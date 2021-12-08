@@ -1,6 +1,6 @@
 
 
-![ui-concept](/Design/ui-concept.png)
+[[Design/ui-concept.png|ui-concept]]
 
 
 ## Initial Notes 
