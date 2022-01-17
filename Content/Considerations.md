@@ -9,6 +9,40 @@
 - Till Next Summer 
 - Glorious Days? 
 
+```
+For Fives and/or First
+
+A Clever Silence
+A Threnody
+There and Back Again
+118
+
+---
+FIRST
+---
+Elderberry Wine
+
+Glorious Days
+Into Me
+Colorado Christmas
+Ageless
+Silverlands Song
+'Till Next Summer
+```
+
+```
+What did you hear in the night?
+Child of wonder foolish fright
+Did you hear the song the ageless cry?
+Sing it softly where the river lies.
+
+Visited by thoughts:
+Cross over blood; wine is better.
+Which one of us will choose the ether?
+Closed in a ring of golden fire,
+balanced eye on the highest wire.
+```
+
 
 
 ## I've seen her – poem / slice 
